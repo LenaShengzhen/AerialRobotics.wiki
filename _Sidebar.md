@@ -1,31 +1,29 @@
-# move planning
-
 
 ## Introduce
 * [Home](Home)
 
 
-# move planning
+# motion planning
 ## Path planning
 * BFS
 * Greedy
 * Dijkstra
-* Astar
-* [Jump Point Search
-* [RRT
+* [Astar](Path_Planning)
+* [Jump Point Search](Path_Planning)
+* [Rapidly-exploring Random Trees
 * [Artificial Potential Fields
 
 
 ## Generating Convex Polytopes
-* [IRIS
-* [Safe Flight Corridors
-* [Stereographic Projection
-* [Sphere Flipping
+* [IRIS](Generating_Convex_Polytopes)
+* [Safe Flight Corridors](Generating_Convex_Polytopes)
+* [Stereographic Projection](Generating_Convex_Polytopes)
+* [Sphere Flipping](Generating_Convex_Polytopes)
 
 
 ## Time Allocation 
 * Average time allocation
-* [Trapezoidal time allocation
+* [Trapezoidal time allocation](Time_Allocation)
 
 
 ## Trajectory Planning 
