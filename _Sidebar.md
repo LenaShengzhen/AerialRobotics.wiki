@@ -1,9 +1,7 @@
 
-## Introduce
-* [Home](Home)
-
-
 # motion planning
+* [Introduce](Home)
+
 ## Path planning
 * BFS
 * Greedy
@@ -41,4 +39,5 @@
 * [Bugfixes](Bugfixes)
 * [Optimizations
 * [Reference](Reference)
-* [Refactor
+* [Refactor](Refactor)
+
