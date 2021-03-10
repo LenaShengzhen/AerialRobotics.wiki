@@ -36,8 +36,8 @@
 * PID
 
 # Others
+* [Refactor](Refactor)
 * [Bugfixes](Bugfixes)
 * [Optimizations
 * [Reference](Reference)
-* [Refactor](Refactor)
 
