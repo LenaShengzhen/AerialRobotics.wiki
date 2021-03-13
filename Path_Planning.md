@@ -22,6 +22,14 @@
 
 
 
+### Probabilistic Road Maps
+A method based on graph search, which converts continuous space into discrete space, and then uses search algorithms such as Astar to find a path on the road map to improve search efficiency
+
+
+
+
+
+
 ### Rapidly-exploring Random Trees
 
 

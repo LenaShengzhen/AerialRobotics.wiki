@@ -8,6 +8,8 @@
 * Dijkstra
 * [Astar](Path_Planning)
 * [Jump Point Search](Path_Planning)
+  * JPS+
+* [Probabilistic Road Maps](Path_Planning)
 * [Rapidly-exploring Random Trees
 * [Artificial Potential Fields
 
@@ -25,9 +27,9 @@
 
 
 ## Trajectory Planning 
-* [Ax = b
-* [closed form
-* [quadratic program
+* [Ax = b](Trajectory_Planning)
+* [closed form](Trajectory_Planning)
+* [quadratic program](Trajectory_Planning)
 * [mixed-integer quadratic program
 * [Bezier curve
 
